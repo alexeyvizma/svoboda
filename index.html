@@ -301,6 +301,69 @@ h1{line-height:1.12}
 .btn:active,.chip:active,.row:active,.ck:active{transform:scale(.97)}
 @media (prefers-reduced-motion:reduce){.strk:after{animation:none;transform:scaleX(1)}}
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jura:wght@400;600;700&family=Poiret+One&display=swap&subset=cyrillic">
+<style id="deco">
+@keyframes fu{from{opacity:0;transform:translateY(10px)}}
+@keyframes fi2{from{opacity:0;transform:translateY(6px)}}
+@keyframes shd{60%,100%{transform:translateX(480%)}}
+:root:root:root:root{--bg:#06080e;--card:#0b101c;--tx:#f4ecd6;--sub:#a8a391;--bl:#d8b45a;--chip:#131a2b;--ln:rgba(216,180,90,.3);--ac:#4fe3d0;color-scheme:dark}
+html:before{content:"";position:fixed;left:0;right:0;top:0;height:70vh;z-index:-1;pointer-events:none;background:repeating-conic-gradient(from -90deg at 50% -8%,rgba(216,180,90,.07) 0 3deg,transparent 3deg 9deg);-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+body{background:radial-gradient(520px 340px at 50% 0,rgba(79,227,208,.07),transparent),#06080e!important;background-attachment:scroll!important;font-family:Jura,Montserrat,"Century Gothic",Futura,-apple-system,Arial,sans-serif}
+h1,h2,h3,.hero h1{font-family:"Poiret One",Jura,Montserrat,"Century Gothic",Futura,Arial,sans-serif!important;font-weight:400!important;text-transform:uppercase;letter-spacing:.1em!important}
+h3{font-size:19px}
+#app>h1:after{content:"\25C6  \2501\2501\2501\2501\2501";display:block;font:10px/1 Arial;letter-spacing:.3em;color:var(--bl);margin-top:10px;opacity:.9}
+.gt{background:linear-gradient(90deg,#a9802a,#f2d27a,#4fe3d0,#f2d27a,#a9802a)!important;background-size:200% 100%!important;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;animation:none!important}
+.card,.hero,.mc{position:relative;border-radius:0!important;border:1px solid var(--ln)!important;background:linear-gradient(160deg,#0f1628,#090d18)!important;box-shadow:inset 0 0 0 4px #090d18,inset 0 0 0 5px rgba(216,180,90,.16)!important}
+.hero{background:repeating-conic-gradient(from -90deg at 50% 125%,rgba(216,180,90,.1) 0 4deg,transparent 4deg 10deg),linear-gradient(180deg,#0f1628,#080b14)!important}
+.card:not(.mc):not(.sos):before,.hero:before{content:"";position:absolute;top:7px;left:7px;width:12px;height:12px;border-top:1px solid var(--bl);border-left:1px solid var(--bl);pointer-events:none}
+.card:not(.mc):not(.sos):after,.hero:after{content:"";position:absolute;right:7px;bottom:7px;width:12px;height:12px;border-bottom:1px solid var(--bl);border-right:1px solid var(--bl);pointer-events:none}
+.blob{display:none!important}
+.em{animation:none!important}
+.sos{border-radius:0!important;animation:none!important;box-shadow:none!important;border:1px solid #ff9f0a!important}
+.btn{border-radius:0!important;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%);background:linear-gradient(135deg,#f2d27a,#a9802a)!important;color:#080b14!important;font-family:Jura,Arial,sans-serif;font-weight:700!important;letter-spacing:.16em!important;box-shadow:none!important}
+.btn.g{background:transparent!important;color:var(--tx)!important;border:1px solid var(--ln)!important;clip-path:none}
+.cta:after{left:-60%;animation:shd 3.6s ease-in-out infinite}
+.chip,.pbd span{border-radius:0!important;border:1px solid var(--ln)!important;text-transform:uppercase;letter-spacing:.08em;background:transparent!important;color:var(--tx)}
+.chip.on,.pbd span:first-child{background:var(--bl)!important;color:#080b14!important;border-color:var(--bl)!important}
+input,textarea,select{border-radius:0!important;background:#0a0f1c!important;border:1px solid var(--ln)!important;color:var(--tx)!important}
+input:focus,textarea:focus{outline:none;border-color:var(--ac)!important;box-shadow:0 0 0 2px rgba(79,227,208,.25)}
+.tab{background:#06080e!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;border-top:1px solid var(--bl)!important;border-radius:0!important}
+.tab button{border-radius:0!important;color:var(--sub)}
+.tab button.on{color:var(--bl)!important;background:transparent!important;box-shadow:inset 0 -2px 0 var(--bl)}
+#lg{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#0b101c!important;border-radius:0!important}
+#lg button{border-radius:0!important}
+#sc{border-radius:0!important;background:#080c17!important;border-top:1px solid var(--bl)!important}
+.big,.prc b,#dn,#mn{font-family:Jura,Arial,sans-serif;font-weight:600;color:var(--bl)}
+.ck,.row{border-radius:0!important}
+.strk:after{background:var(--ac)}
+@supports (animation-timeline:scroll()){body:after{background:linear-gradient(90deg,#a9802a,#f2d27a,#4fe3d0)!important}}
+.step{animation-duration:.34s}
+.step>.card,.step>h2{animation-duration:.4s}
+.rv{transition:opacity .45s,transform .45s cubic-bezier(.2,.8,.2,1);transform:translateY(14px)}.rv.in{transform:none}
+:where(#sc)>*,:where(.rv.in)>*,:where(.step>.card)>*{animation-duration:.4s}
+:where(#app>h1,#sc>h2){animation-duration:.5s}
+#sh,#sh.o{transition-duration:.22s}
+.card.rv:not(.in){will-change:opacity,transform}
+@media (prefers-reduced-motion:reduce){.cta:after{animation:none}}
+.step>:nth-child(2){animation-delay:0.035s}
+.step>:nth-child(3){animation-delay:0.07s}
+.step>:nth-child(4){animation-delay:0.105s}
+.step>:nth-child(5){animation-delay:0.14s}
+.step>:nth-child(6){animation-delay:0.175s}
+.step>:nth-child(7){animation-delay:0.21s}
+:where(#sc)>:nth-child(2),:where(.rv.in)>:nth-child(2){animation-delay:0.03s}
+:where(#sc)>:nth-child(3),:where(.rv.in)>:nth-child(3){animation-delay:0.06s}
+:where(#sc)>:nth-child(4),:where(.rv.in)>:nth-child(4){animation-delay:0.09s}
+:where(#sc)>:nth-child(5),:where(.rv.in)>:nth-child(5){animation-delay:0.12s}
+:where(#sc)>:nth-child(6),:where(.rv.in)>:nth-child(6){animation-delay:0.15s}
+:where(#sc)>:nth-child(7),:where(.rv.in)>:nth-child(7){animation-delay:0.18s}
+:where(#sc)>:nth-child(8),:where(.rv.in)>:nth-child(8){animation-delay:0.21s}
+:where(#sc)>:nth-child(9),:where(.rv.in)>:nth-child(9){animation-delay:0.24s}
+:where(#sc)>:nth-child(10),:where(.rv.in)>:nth-child(10){animation-delay:0.27s}
+:where(#sc)>:nth-child(11),:where(.rv.in)>:nth-child(11){animation-delay:0.3s}
+:where(#sc)>:nth-child(12),:where(.rv.in)>:nth-child(12){animation-delay:0.33s}
+:where(#sc)>:nth-child(13),:where(.rv.in)>:nth-child(13){animation-delay:0.36s}
+</style>
 </head>
 <body>
 <main id="app"></main>
@@ -365,7 +428,7 @@ document.querySelectorAll('#sp .chip').forEach(c=>c.onclick=()=>{sp=+c.dataset.s
 $('#dot').style.animationDuration=sp+'s';
 $('#egn').onclick=()=>{if(run)return;run=true;let r=30;const b=+r0.value;$('#trk').classList.add('run');$('#egn').disabled=true;$('#eres').style.display='none';clearInterval(tmr);tmr=setInterval(()=>{r--;$('#etm').textContent=r;if(r<=0){clearInterval(tmr);run=false;prev=b;$('#trk').classList.remove('run');$('#etm').textContent='30';$('#egn').disabled=false;$('#egn').textContent=Z('Ещё подход');$('#eres').style.display='block';$('#eres').innerHTML=`<h3>${Z('Подход завершён')}</h3><p style='margin:0'>${Z('Выдохни. Оцени силу сейчас: подвинь ползунок выше. Было ')}${b}${Z(' из 10.')}</p>`}},1000)}};
 const RM=matchMedia('(prefers-reduced-motion:reduce)');
-function cu(el,to,suf){if(RM.matches){el.textContent=to+(suf||'');return}let s=null;const f=t=>{if(!el.isConnected)return;s=s||t;const p=Math.min(1,(t-s)/1400);el.textContent=Math.round(to*(1-Math.pow(1-p,3)))+(suf||'');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+function cu(el,to,suf){if(RM.matches){el.textContent=to+(suf||'');return}let s=null;const f=t=>{if(!el.isConnected)return;s=s||t;const p=Math.min(1,(t-s)/900);el.textContent=Math.round(to*(1-Math.pow(1-p,3)))+(suf||'');if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
 function open_(k){clearInterval(tmr);const t=T[k];$('#sc').innerHTML=`<h2>${nm(k)}</h2>${t.h()}<button class="btn g" onclick="cl()" style="margin-top:12px">${UI('close')}</button>`;$('#sh').classList.add('o');$('#sc').scrollTop=0;document.body.style.overflow='hidden';t.f&&t.f()}
 function cl(){clearInterval(tmr);$('#sh').classList.remove('o');document.body.style.overflow=''}
 $('#sh').onclick=e=>{if(e.target.id==='sh')cl()};
@@ -493,8 +556,8 @@ const TX={ru:{t:'Инструменты',sos:'Тянет прямо сейчас
 ua:{t:'Інструменти',sos:'Тягне просто зараз? 😬',sw:'Хвиля бажання: 10 хвилин',ct:'Калібрування 🎯',w:'Сила волі 🔥',cp:'Застосунок створено, щоб допомогти побачити свою ситуацію і дати робочі інструменти. Це не лікування і не заміна лікарю.',eh:'Коли потрібна термінова допомога',eb:'Якщо є думки про самоушкодження, загроза життю або тяжкий стан після відмови від алкоголю чи речовин — телефонуй у швидку (112) або звернись до лікаря.'},
 en:{t:'Tools',sos:'Craving right now? 😬',sw:'Urge wave: 10 minutes',ct:'Calibration 🎯',w:'Willpower 🔥',cp:'This app is made to help you see your situation and give you working tools. It is not treatment and not a substitute for a doctor.',eh:'When you need urgent help',eb:'If you have thoughts of self-harm, a threat to life, or a severe condition after quitting alcohol or substances, call emergency services (112) or see a doctor.'}};
 function home(){mode='home';const H=HT[lang];
-app.innerHTML=`<div class="hero step"><div class="blob b1"></div><div class="blob b2"></div><h1 class="gt" style="font-size:clamp(34px,12.5vw,56px);letter-spacing:.04em;margin:0 0 6px;white-space:nowrap">${H.h}</h1><div style="font-family:Montserrat,Arial,sans-serif;font-weight:500;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--sub);margin:0 0 18px;line-height:1.5">${H.k}</div><div class="bub" id="tw"></div><p style="margin:16px 0 14px;font-size:19px;font-weight:600;line-height:1.35;color:var(--tx)">${H.p}</p><p class="small" style="margin:0 0 8px;color:var(--tx);font-weight:600">${H.g}</p><div class="pls">${H.pl.map(x=>`<span>${x}</span>`).join('')}</div><button class="btn cta" onclick="st=0;A={};quiz()">${H.b}</button><p class="small" style="margin:12px 0 0;text-align:center">${H.s}</p><button class="btn" style="margin-top:18px;background:transparent;color:var(--tx);border:1.5px solid var(--bl);box-shadow:none;font-size:15px;letter-spacing:.04em" onclick="open_('free')">🕊️ ${{ru:'Философия Свободы',ua:'Філософія Свободи',en:'Philosophy of Freedom'}[lang]}</button></div>`;tw()}
-function tools(){const X=TX[lang];app.innerHTML=`<div class="step"><h1 style="font-size:36px">${X.t}</h1><div class="card sos row" onclick="open_('wave')"><div class="ic" style="background:rgba(255,255,255,.25)">🆘</div><div><h3>${X.sos}</h3><p>${X.sw}</p></div></div>${['anti',...Object.keys(T).filter(k=>!['free','invis','anti'].includes(k)),'invis'].map(row).join('')}</div>`}
+app.innerHTML=`<div class="hero step"><div class="blob b1"></div><div class="blob b2"></div><h1 class="gt" style="font-size:clamp(34px,12.5vw,56px);letter-spacing:.04em;margin:0 0 6px;white-space:nowrap">${H.h}</h1><div style="font-family:Montserrat,Arial,sans-serif;font-weight:500;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--sub);margin:0 0 18px;line-height:1.5">${H.k}</div><div class="bub" id="tw"></div><p style="margin:16px 0 14px;font-size:19px;font-weight:600;line-height:1.35;color:var(--tx)">${H.p}</p><p class="small" style="margin:0 0 8px;color:var(--tx);font-weight:600">${H.g}</p><div class="pls">${H.pl.map(x=>`<span>${x}</span>`).join('')}</div><button class="btn cta" onclick="st=0;A={};quiz()">${H.b}</button><p class="small" style="margin:12px 0 0;text-align:center">${H.s}</p><div style="display:flex;gap:10px;margin-top:18px"><button class="btn g" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;font-size:12px;line-height:1.25;letter-spacing:.06em!important;text-align:center" onclick="open_('free')"><span style="font-size:22px">🕊️</span><span>${{ru:'Философия Свободы',ua:'Філософія Свободи',en:'Philosophy of Freedom'}[lang]}</span></button><button class="btn g" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;font-size:12px;line-height:1.25;letter-spacing:.06em!important;text-align:center" onclick="open_('invis')"><span style="font-size:22px">🔒</span><span>${{ru:'Невидимое рабство',ua:'Невидиме рабство',en:'Invisible slavery'}[lang]}</span></button></div></div>`;tw()}
+function tools(){const X=TX[lang];app.innerHTML=`<div class="step"><h1 style="font-size:36px">${X.t}</h1><div class="card sos row" onclick="open_('wave')"><div class="ic" style="background:rgba(255,255,255,.25)">🆘</div><div><h3>${X.sos}</h3><p>${X.sw}</p></div></div>${['anti',...Object.keys(T).filter(k=>!['free','invis','anti'].includes(k))].map(row).join('')}</div>`}
 function will(){const X=TX[lang];app.innerHTML=`<h1 style="font-size:36px" class="step">${X.w}</h1><div class="pbd step"><span>Образовательная программа</span><span>3 дня</span><span>3 видео-сессии</span></div><div class="card rv" style="border:1.5px solid var(--bl)"><h3>Про силу воли тебе соврали 🙃</h3><p>Её не хватает не потому, что ты слабый. Её просто тратят на запрет, а запрету нужна замена.</p><p style="margin:0"><b style="color:var(--tx)">Сила воли — это не «терпи», это умение заменять.</b> Вредное на полезное, срыв на действие.</p></div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px" class="rv">${[['100+','человек переписали сценарий'],['3','дня и 3 видео-сессии'],['100%','анонимность']].map(s=>`<div class="card" style="margin:0;padding:14px;text-align:center"><div data-n="${parseInt(s[0])}" data-s="${s[0].replace(/[0-9]/g,'')}" style="font-size:26px;font-weight:700;color:var(--bl)">${s[0]}</div><div class="small">${s[1]}</div></div>`).join('')}</div>${bookHTML()}<div class="card rv"><p class="small" style="margin:0 0 4px;color:var(--bl);font-weight:600">САМ, В СВОЁМ ТЕМПЕ 🔥</p><h3>Программа «Сила Воли»</h3><p>Три дня, три видео-сессии: как устроен срыв, что делать, когда накрыло, и чем заменить.</p><div class="dy"><span>1</span><div>Как устроен срыв<small>видео-сессия</small></div></div><div class="dy"><span>2</span><div>Что делать, когда накрыло<small>видео-сессия</small></div></div><div class="dy"><span>3</span><div>Замена и твой план<small>видео-сессия</small></div></div><p style="margin:10px 0 6px">Сам решаешь, когда и сколько смотреть. Видео-сессии можно скачать, и они останутся у тебя.</p><div class="fe"><span>🎁</span><div><b>Бонус:</b> авторская книга «Зависимость побеждает зависимость»</div></div><div class="fe"><span>🔁</span><div><b>Бонус:</b> проверенные замены зависимостей на то, что даёт похожий эффект, но без вреда для организма</div></div><div class="prc"><span>Стоимость</span><b><s class="strk"><span data-n="40" data-s=" $">40 $</span></s><span data-n="10" data-s=" $">10 $</span></b></div><button class="btn" style="margin-top:10px" onclick="window.open(PAT,'_blank')">Смотреть программу</button><button class="btn g" style="margin-top:10px" onclick="window.open('https://alexey-vizma.bytesell.app/products/sylavolyi','_blank','noopener')">Купить за криптовалюту</button></div>`;bookInit()}
 const AVI='<svg viewBox="0 0 24 24" width="22" height="22" fill="#141517"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7z"/></svg>';
 const REV=[
@@ -801,3 +864,4 @@ window.sciHtml=function(){
 </script>
 </body>
 </html>
+
